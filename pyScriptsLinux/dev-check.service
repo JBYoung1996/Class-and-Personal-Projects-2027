@@ -1,0 +1,6 @@
+[Unit]
+Description=Local dev repo and disk check
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /mnt/newvolume/NEWPROJECTS2027/pyScriptsLinux/dev_check.py
