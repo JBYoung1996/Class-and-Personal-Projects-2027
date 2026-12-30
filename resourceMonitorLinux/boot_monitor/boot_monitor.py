@@ -168,7 +168,7 @@ def render_snapshot(
     alert = False
 
     header = (
-        f"{pal.bold}{pal.cyan}SYS MONITOR{pal.reset} "
+        f"{pal.bold}{pal.cyan}SYS MONITOR <3{pal.reset} "
         f"{pal.dim}{ts} (warn>={warn_pct:.0f}%){pal.reset}"
     )
     lines = [header, f"{pal.dim}{'─' * 82}{pal.reset}"]
